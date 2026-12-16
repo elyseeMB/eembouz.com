@@ -1,15 +1,38 @@
 <!DOCTYPE html><html lang="fr"> <head><title>Page introuvable | 404 | Portfolio</title><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Ingénieur logiciel. Je construis, code et expérimente sur le web. Projets, écrits et contact."><link rel="canonical" href="https://eembouz.com/fr/404/"><link rel="alternate" hreflang="en" href="https://eembouz.com/404/"><link rel="alternate" hreflang="fr" href="https://eembouz.com/fr/404/"><link rel="alternate" hreflang="x-default" href="https://eembouz.com/404/"><link rel="icon" type="image/png" href="https://eembouz.com/favicon-512.png" sizes="512x512"><link rel="icon" type="image/svg+xml" href="https://eembouz.com/favicon.svg"><link rel="apple-touch-icon" href="https://eembouz.com/apple-touch-icon.png"><link rel="manifest" href="https://eembouz.com/site.webmanifest"><link rel="sitemap" href="https://eembouz.com/sitemap-index.xml"><link rel="icon" type="image/png" href="https://eembouz.com/favicon-96x96.png" sizes="96x96"><link rel="apple-touch-icon" sizes="180x180" href="https://eembouz.com/apple-touch-icon.png"><meta name="theme-color" content="#0b1014"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet"><meta property="og:site_name" content="Elysee Mboussa"><meta property="og:title" content="Page introuvable | 404 | Portfolio"><meta property="og:type" content="website"><meta property="og:description" content="Ingénieur logiciel. Je construis, code et expérimente sur le web. Projets, écrits et contact."><meta property="og:image" content="https://eembouz.com/hero_img.jpg"><meta property="og:url" content="https://eembouz.com/fr/404/"><meta property="og:locale" content="fr_FR"><meta name="robots" content="noindex, nofollow"><meta name="google-site-verification" content="hyeUNyeanb3BYVbCmMJKMIiXusraMSWPSCNMBn83Sk8"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Page introuvable | 404 | Portfolio"><meta name="twitter:description" content="Ingénieur logiciel. Je construis, code et expérimente sur le web. Projets, écrits et contact."><meta name="twitter:image" content="https://eembouz.com/hero_img.jpg"><meta name="twitter:site" content="@EmmanuelitoElysee"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Emmanuelito Elysee","url":"https://eembouz.com/","inLanguage":"fr"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Elysee Mboussa","url":"https://eembouz.com/","sameAs":["https://github.com/elyseeMB","https://www.linkedin.com/in/%CE%BEmmanuelito-mboussa-49099932a"]}</script><script defer src="https://analytics.eembouz.com/script.js" data-website-id="bb6c6f9f-d1d4-4f8d-9d19-3317795bb3dd" data-host-url="https://analytics.eembouz.com"></script><script>
-      const applyTheme = () => {
-        let stored = null;
-        try {
-          stored = localStorage.getItem("theme");
-        } catch {}
-        const dark = stored
-          ? stored === "dark"
-          : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.classList.toggle("dark", dark);
-        document.documentElement.style.colorScheme = dark ? "dark" : "light";
-      };
-      applyTheme();
-      document.addEventListener("astro:after-swap", applyTheme);
-    </script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CWs-ObRl.js"></script><link rel="stylesheet" href="/_astro/505.DtVh3Klb.css"></head> <body class="m-0 min-h-dvh bg-[#0b1014] text-gray-1200 font-sans antialiased">  <main class="grid min-h-dvh place-items-center px-[0.9rem]"> <div class="flex flex-col gap-5 text-center"> <span class="text-[1rem]">Page introuvable | 404</span> <a class="text-[0.8rem] underline text-[#3b9eff]" href="/fr/">Retour à l&#39;accueil</a> </div> </main>  </body></html>
+      (() => {
+        const root = document.documentElement;
+        const media = window.matchMedia("(prefers-color-scheme: dark)");
+
+        const getStoredTheme = () => {
+          try {
+            return localStorage.getItem("theme");
+          } catch {
+            return null;
+          }
+        };
+
+        const applyTheme = () => {
+          root.classList.add("js");
+
+          const stored = getStoredTheme();
+          const dark = stored ? stored === "dark" : media.matches;
+
+          root.classList.toggle("dark", dark);
+          root.style.colorScheme = dark ? "dark" : "light";
+        };
+
+        applyTheme();
+
+        if (window.__themeListenerBound) {
+          return;
+        }
+        window.__themeListenerBound = true;
+
+        document.addEventListener("astro:after-swap", applyTheme);
+        media.addEventListener("change", () => {
+          if (!getStoredTheme()) {
+            applyTheme();
+          }
+        });
+      })();
+    </script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.CWs-ObRl.js"></script><link rel="stylesheet" href="/_astro/505.CrhDOg9d.css"></head> <body class="m-0 min-h-dvh bg-[var(--page-bg)] text-[var(--page-fg)] font-sans antialiased">  <main class="grid min-h-dvh place-items-center px-[0.9rem]"> <div class="flex flex-col gap-5 text-center"> <span class="text-[1rem]">Page introuvable | 404</span> <a class="text-[0.8rem] underline text-[#3b9eff]" href="/fr/">Retour à l&#39;accueil</a> </div> </main>  </body></html>
